@@ -2,7 +2,7 @@
 
 import { S3Client, GetObjectCommand } from "@aws-sdk/client-s3";
 import { SESv2Client, SendEmailCommand } from "@aws-sdk/client-sesv2";
-const s3 = new S3Client({signatureVersion: 'v4'});
+const s3 = new S3Client();
 const ses = new SESv2Client();
 console.log("AWS Lambda SES Forwarder // @arithmetric // Version 5.1.0");
 
