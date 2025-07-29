@@ -21,7 +21,7 @@ export const handler = async (event, context) => {
         return { statusCode: 500 };
     }
     if (sesNotification.receipt.recipients[0] === 'sapper-bot@eladheller.com') {
-        sqs.send(new SendMessageCommand({
+        await sqs.send(new SendMessageCommand({
             QueueUrl: process.env.SQS_QUEUE_URL,
             MessageBody: JSON.stringify({
                 email: sesNotification.mail.commonHeaders,
