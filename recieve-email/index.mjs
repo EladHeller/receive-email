@@ -28,6 +28,8 @@ export const handler = async (event, context) => {
                 messageId: sesNotification.mail.messageId,
             }),
         }));
+        // Don't send email for wikipedia notifications, The bot will write it in wikipedia
+        return;
     }        
 
   console.log(`Fetching email from s3://${bucketName}/${objectKey}`);
