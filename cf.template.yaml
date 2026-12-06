@@ -85,7 +85,7 @@ Resources:
   EmailProcessingLambda:
     Type: AWS::Lambda::Function
     Properties:
-      Runtime: nodejs22.x
+      Runtime: nodejs26.x
       Handler: recieve-email/index.handler
       Role: !GetAtt EmailLambdaRole.Arn
       FunctionName: !Sub "EmailProcessingLambda"
